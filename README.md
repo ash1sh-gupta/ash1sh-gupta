@@ -58,7 +58,7 @@
 |---------|-------------|
 | 📚 **Library Management System** | Java + JDBC + MySQL application for managing books and records |
 | 🤖 **AI Document Assistant** | Tool for processing and summarizing text using AI APIs |
-| 💻 **DSA in Java** | Collection of Java programs created for practice and learning |
+| 🔗 **Digital Evidence Chain** | Application focused on maintaining the integrity and traceability of digital evidence through secure record management and cryptographic hash verification. |
 
 ---
 
